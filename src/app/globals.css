@@ -1,26 +1,62 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #140d08;
+  --foreground: #f7efe7;
+  --primary: #dfa862;
+  --primary-dark: #c48c48;
+  --secondary: #3a281a;
+  --accent: #dfa862;
+  --muted: #b5a89b;
+  --surface: #1c1a1b;
+  --border: #ffffff1a;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-surface: var(--surface);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-wood-950: #140d08;
+  --color-wood-900: #1f140d;
+  --color-wood-700: #4a3120;
+  --color-gold: #dfa862;
+  --color-gold-light: #efc286;
+  --color-cream: #f4ece4;
+  --font-sans: var(--font-cairo), "Segoe UI", Tahoma, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+html { scroll-behavior: smooth; }
 
 body {
+  margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+::selection { background: var(--accent); color: #140d08; }
+
+@layer components {
+  .container-main { width: min(1280px, calc(100% - 48px)); margin-inline: auto; }
+  .section-padding { padding-block: 96px; }
+  .gold-text { color: var(--accent); }
+  .premium-card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; }
+  .wood-bg { background: radial-gradient(ellipse at 70% 20%, #4a3120 0%, #24170e 45%, #140d08 100%); }
+  .btn-gold { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; border-radius: 9999px; background: linear-gradient(180deg, #efc286, #d39a54); color: #2a1a0d; font-weight: 700; padding: .7rem 1.8rem; transition: filter .2s; }
+  .btn-gold:hover { filter: brightness(1.08); }
+  .panel { border-radius: 1rem; background: var(--surface); border: 1px solid var(--border); }
+}
+
+@media (max-width: 768px) {
+  .container-main { width: calc(100% - 32px); }
+  .section-padding { padding-block: 60px; }
 }
