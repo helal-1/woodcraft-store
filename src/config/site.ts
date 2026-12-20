@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "Helal Wood",
+  name: "Artisan Wood",
   tagline: "Carpentry & More",
   email: "info@woodcraft.com",
   // TODO: حط روابط صفحاتك

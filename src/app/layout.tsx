@@ -7,8 +7,12 @@ import "./globals.css";
 const cairo = Cairo({ subsets: ["arabic", "latin"], variable: "--font-cairo" });
 
 export const metadata: Metadata = {
-  title: "Helal Wood | فن النجارة",
+  title: "Artisan Wood | فن النجارة",
   description: "تصاميم خشبية عصرية بجودة عالية",
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/apple-touch-icon.png",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
