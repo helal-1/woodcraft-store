@@ -36,7 +36,7 @@ export default function AboutTeaser() {
           <MaskText className="mt-2 text-3xl font-bold md:text-4xl">{t("شغف بالنجارة ... وإبداع لا ينتهي", "A passion for wood, endless creativity")}</MaskText>
           <p data-fade data-delay="0.1" className="mt-5 leading-loose text-white/80">
             {t(
-              "أنا محمد هلال، نجار محترف بخبرة تزيد عن 15 عاماً في مجال النجارة وتصميم الأثاث الخشبي. أؤمن بأن التفاصيل الصغيرة تصنع فرقاً كبيراً في جمال منزلك ومساحتك.",
+              "أنااحمد، نجار محترف بخبرة تزيد عن 15 عاماً في مجال النجارة وتصميم الأثاث الخشبي. أؤمن بأن التفاصيل الصغيرة تصنع فرقاً كبيراً في جمال منزلك ومساحتك.",
               "I am Mohamed Helal, a carpenter with over 15 years of experience in woodwork and furniture design. I believe small details make a big difference to your home.",
             )}
           </p>

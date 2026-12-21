@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useT } from "@/components/providers/LanguageProvider";
 import MaskText from "@/components/shared/MaskText";
 
-const words = ["Helal Wood", "فن النجارة", "Carpentry & More", "صناعة بشغف"];
+const words = ["Artisan Wood", "فن النجارة", "Carpentry & More", "صناعة بشغف"];
 
 export default function CtaMarquee() {
   const t = useT();

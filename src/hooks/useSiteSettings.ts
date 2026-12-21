@@ -38,8 +38,8 @@ export function useSiteSettings() {
         if (!data) return;
         setSettings({
           email: data.email || defaults.email,
-          phone: data.phone || "",
-          whatsapp: data.whatsapp || "",
+          phone: data.phone || "+201092882189",
+          whatsapp: data.whatsapp || "+201092882189",
           facebook: safeUrl(data.facebook, "#"),
           instagram: safeUrl(data.instagram, "#"),
           youtube: safeUrl(data.youtube, "#"),
