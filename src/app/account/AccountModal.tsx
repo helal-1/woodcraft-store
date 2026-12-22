@@ -6,7 +6,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ClipboardList, LayoutDashboard, LogOut, X } from "lucide-react";
 import { useT } from "@/components/providers/LanguageProvider";
-import LoginModal from "@/components/auth/LoginModal";
+import LoginModal from "@/app/auth/LoginModal";
 import { createClient } from "@/lib/supabase/client";
 
 export default function AccountModal({ onClose }: { onClose: () => void }) {

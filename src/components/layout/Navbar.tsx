@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import { Menu, Package, Search, ShoppingBag, UserRound, X } from "lucide-react";
 import Logo from "@/components/shared/Logo";
-import LoginModal from "@/components/auth/LoginModal";
+import LoginModal from "@/app/auth/LoginModal";
 import AccountModal from "@/app/account/AccountModal";
 import OrdersModal from "@/app/account/orders/OrdersModal";
 import SearchModal from "@/components/search/SearchModal";
